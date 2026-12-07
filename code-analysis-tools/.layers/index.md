@@ -9,7 +9,7 @@ duration: 15
 requires: "0.4.0"
 ---
 
-Les labs de ce stack ont utilisé trois outils légers, ESLint, jscpd et Semgrep, sans serveur et sans compte. Ce n'est qu'un choix parmi d'autres : en entreprise, vous croiserez souvent SonarQube, ou les analyses intégrées à GitHub et GitLab. Ce bit les compare selon quatre questions simples, pour que vous sachiez choisir, et défendre votre choix.
+Trois outils légers, ESLint, jscpd et Semgrep, analysent un projet sans serveur et sans compte. Ils ne sont pas les seuls : en entreprise, vous croiserez souvent SonarQube, ou les analyses intégrées à GitHub et GitLab. Ce bit les compare selon quatre questions simples, pour que vous sachiez choisir, et défendre votre choix.
 
 **Pour qui** : un développeur qui a déjà lancé un analyseur de code, ou fait le lab [Mesurer la dette avec Semgrep, ESLint et jscpd](https://byte-layers.com/fr/labs/measure-debt).
 
@@ -30,7 +30,7 @@ Tous ces outils font de l'**analyse statique** : ils lisent le code sans l'exéc
 
 ## 2 - Les outils en ligne de commande
 
-Ce sont ceux des labs. Ils tournent sur le poste ou dans un job de pipeline, et rien ne quitte la machine.
+Ils tournent sur le poste ou dans un job de pipeline, et rien ne quitte la machine.
 
 | Outil | Ce qu'il mesure | Coût |
 |---|---|---|
@@ -85,7 +85,7 @@ Il n'y a pas de meilleur outil, seulement un outil adapté au contexte :
 | Contexte | Un choix raisonnable |
 |---|---|
 | un projet open source, public | SonarQube Cloud ou CodeQL, gratuits pour les projets publics, avec historique et affichage dans les pull requests |
-| une petite équipe, code privé, sans budget | les outils en ligne de commande dans le pipeline, comme dans les labs ; SonarQube Community Build si l'on veut un tableau de bord sur la branche principale |
+| une petite équipe, code privé, sans budget | les outils en ligne de commande dans le pipeline ; SonarQube Community Build si l'on veut un tableau de bord sur la branche principale |
 | un code qui ne doit pas quitter l'entreprise (santé, défense, données sensibles) | des outils qui tournent chez vous : la ligne de commande, ou SonarQube Server hébergé en interne ; pas de service en ligne |
 | une grande entreprise déjà sur une forge payante | l'analyse de la forge (GitLab Ultimate, GitHub Code Security) pour la sécurité, SonarQube pour la maintenabilité |
 

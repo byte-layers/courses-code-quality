@@ -74,7 +74,7 @@ Le référentiel invite à publier une **déclaration d'écoconception**, qui di
 | Cyber Resilience Act | règlement | en vigueur ; l'obligation de signaler les vulnérabilités activement exploitées s'applique depuis le 11 septembre 2026, l'essentiel des exigences de sécurité des produits à partir du 11 décembre 2027 |
 | NIS2 | directive | sécurité des entités essentielles et importantes ; en France, le projet de loi qui la transpose, dit loi Résilience, était encore en discussion au Parlement |
 
-**Dans le pipeline.** C'est le domaine le plus automatisable : analyse statique du code (SAST), analyse des dépendances (`npm audit`), détection des secrets commités. Les autres contenus de ce stack les mettent en place.
+**Dans le pipeline.** C'est le domaine le plus automatisable : analyse statique du code (SAST), analyse des dépendances (par exemple `npm audit` ou `pip-audit`), détection des secrets commités. Le bit [SAST, SCA, secrets, épinglage : sécuriser la chaîne logicielle](https://byte-layers.com/fr/bits/sast-sca-secrets) les détaille.
 
 ## 5 - Le design de l'État : le DSFR
 
